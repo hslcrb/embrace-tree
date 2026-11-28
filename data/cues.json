@@ -1,0 +1,508 @@
+{
+  "artist": "유리상자",
+  "title": "아름다운 세상",
+  "album": "사랑찾기",
+  "album_year": 1998,
+  "album_track": 4,
+  "time_unit": "integer_milliseconds",
+  "interval": "start_inclusive_end_exclusive",
+  "reel": {
+    "reference": "bugs_79768",
+    "song_in_ms": 22477,
+    "song_out_ms": 67477,
+    "duration_ms": 45000,
+    "anchor": "verse_1.line_1"
+  },
+  "primary": {
+    "id": "bugs_79768",
+    "source_song": "https://music.bugs.co.kr/track/79768",
+    "source_timing": "https://music.bugs.co.kr/player/lyrics/T/79768",
+    "duration_display": "03:52",
+    "timing_kind": "player_line_display",
+    "precision": "rounded_to_nearest_millisecond",
+    "coverage": "16 timed nonempty rows, through chorus_4; later vocals are unmarked by this source",
+    "cues": [
+      {
+        "section": "verse_1",
+        "line": 1,
+        "song_ms": 22477,
+        "reel_ms": 0
+      },
+      {
+        "section": "verse_1",
+        "line": 2,
+        "song_ms": 30697,
+        "reel_ms": 8220
+      },
+      {
+        "section": "verse_1",
+        "line": 3,
+        "song_ms": 38499,
+        "reel_ms": 16022
+      },
+      {
+        "section": "verse_1",
+        "line": 4,
+        "song_ms": 46301,
+        "reel_ms": 23824
+      },
+      {
+        "section": "chorus_1",
+        "line": 1,
+        "song_ms": 53174,
+        "reel_ms": 30697
+      },
+      {
+        "section": "chorus_1",
+        "line": 2,
+        "song_ms": 61161,
+        "reel_ms": 38684
+      },
+      {
+        "section": "verse_2",
+        "line": 1,
+        "song_ms": 71982
+      },
+      {
+        "section": "verse_2",
+        "line": 2,
+        "song_ms": 79644
+      },
+      {
+        "section": "verse_2",
+        "line": 3,
+        "song_ms": 87586
+      },
+      {
+        "section": "verse_2",
+        "line": 4,
+        "song_ms": 95388
+      },
+      {
+        "section": "chorus_2",
+        "line": 1,
+        "song_ms": 102446
+      },
+      {
+        "section": "chorus_2",
+        "line": 2,
+        "song_ms": 110295
+      },
+      {
+        "section": "chorus_3",
+        "line": 1,
+        "song_ms": 131843
+      },
+      {
+        "section": "chorus_3",
+        "line": 2,
+        "song_ms": 139877
+      },
+      {
+        "section": "chorus_4",
+        "line": 1,
+        "song_ms": 147632
+      },
+      {
+        "section": "chorus_4",
+        "line": 2,
+        "song_ms": 155388
+      }
+    ]
+  },
+  "comparison": {
+    "id": "netease_413812262",
+    "source_song": "https://music.163.com/song?id=413812262",
+    "source_timing": "https://music.163.com/api/song/lyric?id=413812262&lv=1&tv=-1&kv=-1",
+    "duration_ms": 232571,
+    "timing_kind": "contributor_phrase_display",
+    "coverage": "49 timed nonempty phrases; the opening blank row and final note release are not vocal cues",
+    "cues": [
+      {
+        "section": "verse_1",
+        "phrase": 1,
+        "song_ms": 23278
+      },
+      {
+        "section": "verse_1",
+        "phrase": 2,
+        "song_ms": 27701
+      },
+      {
+        "section": "verse_1",
+        "phrase": 3,
+        "song_ms": 31870
+      },
+      {
+        "section": "verse_1",
+        "phrase": 4,
+        "song_ms": 34703
+      },
+      {
+        "section": "verse_1",
+        "phrase": 5,
+        "song_ms": 36584
+      },
+      {
+        "section": "verse_1",
+        "phrase": 6,
+        "song_ms": 42070
+      },
+      {
+        "section": "verse_1",
+        "phrase": 7,
+        "song_ms": 47300
+      },
+      {
+        "section": "verse_1",
+        "phrase": 8,
+        "song_ms": 49892
+      },
+      {
+        "section": "chorus_1",
+        "phrase": 1,
+        "song_ms": 53040
+      },
+      {
+        "section": "chorus_1",
+        "phrase": 2,
+        "song_ms": 57303
+      },
+      {
+        "section": "chorus_1",
+        "phrase": 3,
+        "song_ms": 60974
+      },
+      {
+        "section": "chorus_1",
+        "phrase": 4,
+        "song_ms": 65161
+      },
+      {
+        "section": "verse_2",
+        "phrase": 1,
+        "song_ms": 71118
+      },
+      {
+        "section": "verse_2",
+        "phrase": 2,
+        "song_ms": 75519
+      },
+      {
+        "section": "verse_2",
+        "phrase": 3,
+        "song_ms": 78030
+      },
+      {
+        "section": "verse_2",
+        "phrase": 4,
+        "song_ms": 82723
+      },
+      {
+        "section": "verse_2",
+        "phrase": 5,
+        "song_ms": 86225
+      },
+      {
+        "section": "verse_2",
+        "phrase": 6,
+        "song_ms": 90854
+      },
+      {
+        "section": "verse_2",
+        "phrase": 7,
+        "song_ms": 94691
+      },
+      {
+        "section": "verse_2",
+        "phrase": 8,
+        "song_ms": 99357
+      },
+      {
+        "section": "chorus_2",
+        "phrase": 1,
+        "song_ms": 101757
+      },
+      {
+        "section": "chorus_2",
+        "phrase": 2,
+        "song_ms": 106358
+      },
+      {
+        "section": "chorus_2",
+        "phrase": 3,
+        "song_ms": 110947
+      },
+      {
+        "section": "chorus_2",
+        "phrase": 4,
+        "song_ms": 114419
+      },
+      {
+        "section": "chorus_3",
+        "phrase": 1,
+        "song_ms": 118194
+      },
+      {
+        "section": "chorus_3",
+        "phrase": 2,
+        "song_ms": 131789
+      },
+      {
+        "section": "chorus_3",
+        "phrase": 3,
+        "song_ms": 140014
+      },
+      {
+        "section": "chorus_3",
+        "phrase": 4,
+        "song_ms": 145293
+      },
+      {
+        "section": "chorus_4",
+        "phrase": 1,
+        "song_ms": 147008
+      },
+      {
+        "section": "chorus_4",
+        "phrase": 2,
+        "song_ms": 151526
+      },
+      {
+        "section": "chorus_4",
+        "phrase": 3,
+        "song_ms": 156273
+      },
+      {
+        "section": "chorus_4",
+        "phrase": 4,
+        "song_ms": 159296
+      },
+      {
+        "section": "vocalise_1",
+        "phrase": 1,
+        "song_ms": 164043
+      },
+      {
+        "section": "vocalise_1",
+        "phrase": 2,
+        "song_ms": 168194
+      },
+      {
+        "section": "vocalise_1",
+        "phrase": 3,
+        "song_ms": 171474
+      },
+      {
+        "section": "vocalise_1",
+        "phrase": 4,
+        "song_ms": 176308
+      },
+      {
+        "section": "vocalise_1",
+        "phrase": 5,
+        "song_ms": 179613
+      },
+      {
+        "section": "vocalise_1",
+        "phrase": 6,
+        "song_ms": 183464
+      },
+      {
+        "section": "vocalise_1",
+        "phrase": 7,
+        "song_ms": 188254
+      },
+      {
+        "section": "vocalise_1",
+        "phrase": 8,
+        "song_ms": 191481
+      },
+      {
+        "section": "chorus_5",
+        "phrase": 1,
+        "song_ms": 196130
+      },
+      {
+        "section": "chorus_5",
+        "phrase": 2,
+        "song_ms": 199676
+      },
+      {
+        "section": "chorus_5",
+        "phrase": 3,
+        "song_ms": 202912
+      },
+      {
+        "section": "chorus_5",
+        "phrase": 4,
+        "song_ms": 207452
+      },
+      {
+        "section": "vocalise_outro",
+        "phrase": 1,
+        "song_ms": 209657
+      },
+      {
+        "section": "vocalise_outro",
+        "phrase": 2,
+        "song_ms": 214451
+      },
+      {
+        "section": "vocalise_outro",
+        "phrase": 3,
+        "song_ms": 217353
+      },
+      {
+        "section": "vocalise_outro",
+        "phrase": 4,
+        "song_ms": 220997
+      },
+      {
+        "section": "vocalise_outro",
+        "phrase": 5,
+        "song_ms": 222766
+      }
+    ]
+  },
+  "other_catalogues": [
+    {
+      "source": "https://itunes.apple.com/lookup?id=767529826&country=us",
+      "id": "apple_767529826",
+      "duration_ms": 235520
+    },
+    {
+      "source": "https://www.genie.co.kr/detail/songInfo?xgnm=16267691",
+      "id": "genie_16267691",
+      "duration_display": "03:55"
+    },
+    {
+      "source": "https://www.music-flo.com/api/meta/v1/track/79768",
+      "id": "flo_79768",
+      "duration_display": "03:52"
+    }
+  ],
+  "video_comparison": {
+    "id": "youtube_BNcancQY99I",
+    "publisher": "OGAM Entertainment",
+    "source_song": "https://www.youtube.com/watch?v=BNcancQY99I",
+    "language": "ko",
+    "caption_origin": "not_reported",
+    "duration_display": "03:53",
+    "timing_kind": "video_caption_segment_start",
+    "precision": "whole_seconds_displayed",
+    "coverage": "22 section, line or phrase landmarks selected from 63 returned Korean caption segments",
+    "cues": [
+      {
+        "section": "verse_1",
+        "landmark": "line_1",
+        "song_ms": 22000
+      },
+      {
+        "section": "verse_1",
+        "landmark": "line_2",
+        "song_ms": 30000
+      },
+      {
+        "section": "verse_1",
+        "landmark": "line_3",
+        "song_ms": 38000
+      },
+      {
+        "section": "verse_1",
+        "landmark": "line_4",
+        "song_ms": 46000
+      },
+      {
+        "section": "chorus_1",
+        "landmark": "line_1",
+        "song_ms": 53000
+      },
+      {
+        "section": "chorus_1",
+        "landmark": "line_2",
+        "song_ms": 61000
+      },
+      {
+        "section": "chorus_1",
+        "landmark": "title_phrase",
+        "song_ms": 65000
+      },
+      {
+        "section": "verse_2",
+        "landmark": "line_1",
+        "song_ms": 72000
+      },
+      {
+        "section": "verse_2",
+        "landmark": "line_2",
+        "song_ms": 80000
+      },
+      {
+        "section": "verse_2",
+        "landmark": "line_3",
+        "song_ms": 87000
+      },
+      {
+        "section": "verse_2",
+        "landmark": "line_4",
+        "song_ms": 95000
+      },
+      {
+        "section": "chorus_2",
+        "landmark": "line_1",
+        "song_ms": 102000
+      },
+      {
+        "section": "chorus_2",
+        "landmark": "line_2",
+        "song_ms": 110000
+      },
+      {
+        "section": "chorus_2",
+        "landmark": "title_phrase",
+        "song_ms": 114000
+      },
+      {
+        "section": "chorus_3",
+        "landmark": "line_1",
+        "song_ms": 132000
+      },
+      {
+        "section": "chorus_3",
+        "landmark": "line_2",
+        "song_ms": 140000
+      },
+      {
+        "section": "chorus_4",
+        "landmark": "line_1",
+        "song_ms": 147000
+      },
+      {
+        "section": "chorus_4",
+        "landmark": "line_2",
+        "song_ms": 155000
+      },
+      {
+        "section": "vocalise_1",
+        "landmark": "start",
+        "song_ms": 163000
+      },
+      {
+        "section": "chorus_5",
+        "landmark": "line_1",
+        "song_ms": 195000
+      },
+      {
+        "section": "chorus_5",
+        "landmark": "line_2",
+        "song_ms": 203000
+      },
+      {
+        "section": "vocalise_outro",
+        "landmark": "start",
+        "song_ms": 210000
+      }
+    ]
+  }
+}
