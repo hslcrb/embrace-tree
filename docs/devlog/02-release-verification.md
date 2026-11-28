@@ -63,3 +63,16 @@ ffprobe -v error -count_frames -show_streams embrace-tree-cover.png
 ```
 
 [이전 개발기 · 어깨 하나만큼의 숲](01-embrace-tree.md)
+
+
+## GitHub Releases 첨부 파일 최종 검증
+
+2026-11-28 16:44 KST에 릴리즈 에셋 API에서 다음 세 파일의 `uploaded` 상태를 확인했다. 각 첨부의 실제 다운로드 주소에서 다시 받아 SHA-256을 대조했고, 내려받은 MP4의 1,350프레임을 오류 없이 디코딩했다. 영상은 45.000초다.
+
+| 파일 | GitHub 에셋 ID | 바이트 | SHA-256 |
+| --- | ---: | ---: | --- |
+| [embrace-tree-1080p30-silent.mp4](https://github.com/hslcrb/embrace-tree/releases/download/v1.0.0/embrace-tree-1080p30-silent.mp4) | 803707703 | 6,440,332 | `92d4f98312952433e1525af9ecc5fc8abe13b8406fe28c852e334584d40d3bd2` |
+| [embrace-tree-cover.png](https://github.com/hslcrb/embrace-tree/releases/download/v1.0.0/embrace-tree-cover.png) | 803708370 | 1,674,416 | `edb166dea97ca22aa199b0a021febba57a722fbd35db2aca152861e2a0816ccd` |
+| [SHA256SUMS.txt](https://github.com/hslcrb/embrace-tree/releases/download/v1.0.0/SHA256SUMS.txt) | 803708798 | 187 | `17a02bc0abe165a00918c55b959a1934bbc7d9e43314b682ee58c3d682b633ce` |
+
+[공개 첨부 목록](https://github.com/hslcrb/embrace-tree/releases/tag/v1.0.0)
