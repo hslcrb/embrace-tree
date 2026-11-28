@@ -6,7 +6,9 @@
 
 ![비, 틈, 곁, 품으로 이어지는 여섯 장면. 두 사람이 서로에게 다가서고 복숭아빛 꽃이 핀 나무 아래 새 사람이 들어온다.](media/contact-sheet.jpg)
 
-**릴스용 마스터** `embrace-tree-1080p30-silent.mp4` · 1080×1920 · 30 fps · 45초 · H.264 · 무음. 표지 `embrace-tree-cover.png`는 마지막 꽃그늘이 완성된 43.9초의 원본 프레임이다.
+**[릴스용 무음 MP4 다운로드](https://github.com/hslcrb/embrace-tree/raw/refs/heads/main/media/master/embrace-tree-1080p30-silent.mp4)** · 1080×1920 · 30 fps · 45초 · H.264
+
+[세로 표지 PNG](https://github.com/hslcrb/embrace-tree/raw/refs/heads/main/media/master/embrace-tree-cover.png)는 마지막 꽃그늘이 완성된 43.9초의 원본 프레임이다. [파일 검증용 SHA-256](media/master/SHA256SUMS.txt)도 함께 제공한다.
 
 [개발기](docs/devlog/01-embrace-tree.md) · [음악 선택 가이드](docs/music-sync.md) · [전체 가사 표시 시간 데이터](data/cues.json) · [마지막 나무를 ASCII 평문으로 보기](media/tree.txt)
 
